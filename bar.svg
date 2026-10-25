@@ -2,21 +2,23 @@
   <defs>
     <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
         <stop offset="0%" stop-color="#3178c6" />
-        <stop offset="48.6043418832888%" stop-color="#3178c6" />
-        <stop offset="48.6043418832888%" stop-color="#3572A5" />
-        <stop offset="72.36808728096639%" stop-color="#3572A5" />
-        <stop offset="72.36808728096639%" stop-color="#663399" />
-        <stop offset="83.94217389698186%" stop-color="#663399" />
-        <stop offset="83.94217389698186%" stop-color="#f1e05a" />
-        <stop offset="88.86342646750975%" stop-color="#f1e05a" />
-        <stop offset="88.86342646750975%" stop-color="#dea584" />
-        <stop offset="91.87897893090667%" stop-color="#dea584" />
-        <stop offset="91.87897893090667%" stop-color="#89e051" />
-        <stop offset="94.63704761787486%" stop-color="#89e051" />
-        <stop offset="94.63704761787486%" stop-color="#f34b7d" />
-        <stop offset="96.95612555258653%" stop-color="#f34b7d" />
-        <stop offset="96.95612555258653%" stop-color="#000080" />
-        <stop offset="98.11006169266952%" stop-color="#000080" />
+        <stop offset="44.270708906049336%" stop-color="#3178c6" />
+        <stop offset="44.270708906049336%" stop-color="#3572A5" />
+        <stop offset="71.20723206424513%" stop-color="#3572A5" />
+        <stop offset="71.20723206424513%" stop-color="#663399" />
+        <stop offset="81.74935648311714%" stop-color="#663399" />
+        <stop offset="81.74935648311714%" stop-color="#f1e05a" />
+        <stop offset="86.2318231015551%" stop-color="#f1e05a" />
+        <stop offset="86.2318231015551%" stop-color="#e34c26" />
+        <stop offset="90.13890991885238%" stop-color="#e34c26" />
+        <stop offset="90.13890991885238%" stop-color="#dea584" />
+        <stop offset="92.88559139061334%" stop-color="#dea584" />
+        <stop offset="92.88559139061334%" stop-color="#89e051" />
+        <stop offset="95.48758671354946%" stop-color="#89e051" />
+        <stop offset="95.48758671354946%" stop-color="#f34b7d" />
+        <stop offset="97.59989232658691%" stop-color="#f34b7d" />
+        <stop offset="97.59989232658691%" stop-color="#000080" />
+        <stop offset="98.65094186196492%" stop-color="#000080" />
     </linearGradient>
   </defs>
   <rect x="0" y="0" width="100%" height="6px" fill="url(#gradient)" rx="1.5" />
