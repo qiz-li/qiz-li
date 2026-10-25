@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   build:
@@ -40,3 +41,10 @@ jobs:
           git add -A
           git diff-index --quiet HEAD || git commit -m "🤖  docs: Automated languages update" -m "Automated README top languages update using GitHub Actions."
           git push
+
+      # Scheduled workflows get disabled after 60 days without repo activity;
+      # re-enabling on every run resets that timer.
+      - name: Keep workflow alive
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/main.yml/enable"
