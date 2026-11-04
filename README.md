@@ -1,9 +1,9 @@
 ``` yaml
 Top languages:
-  - TypeScript 44%
+  - TypeScript 43%
   - Python 26%
   - CSS 10%
-  - JavaScript 4%
+  - JavaScript 6%
   - HTML 3%
   - Rust 2%
   - Shell 2%
